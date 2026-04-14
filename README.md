@@ -327,20 +327,8 @@ I chose dynamic categories because they are easier to demonstrate and more flexi
 
 Tags are free-form text in the assignment, but separate tag endpoints were also requested. Keeping them in a dedicated collection makes create, update, delete, and filtering simpler.
 
-## Demo Video Checklist
+## Demo Video:
 
-Use this flow for your video:
-
-1. Show `docker compose up --build`
-2. Register and login a user
-3. Create categories and tags
-4. Create a task with due date
-5. Show filtering by category and tags
-6. Update the due date to explain reminder rescheduling
-7. Mark the task as completed
-8. Show webhook delivery on `webhook.site`
-9. Show logs in `logs/reminders.log` and `logs/webhook.log`
-10. Briefly explain retry logic and reminder cancellation
 
 ## GitHub Flow
 
@@ -359,30 +347,3 @@ git branch -M main
 git remote add origin <your-github-repo-url>
 git push -u origin main
 ```
-
-## Good Commit Messages
-
-- `setup project structure with docker and database configs`
-- `add authentication with postgres and jwt`
-- `add task category and tag management`
-- `add reminder scheduling with bullmq and redis`
-- `add completion webhook with retry logic`
-- `write assignment documentation and setup guide`
-
-## Fast Codex Prompts
-
-Use prompts like these if you want Codex to continue quickly without messy output:
-
-- `Build a simple Express backend with PostgreSQL for users, MongoDB for tasks, and Redis BullMQ for background jobs. Keep the code beginner-friendly and modular.`
-- `Add JWT auth with register, login, and profile endpoints using PostgreSQL and Sequelize.`
-- `Add task CRUD with dueDate, status, category, and tags using MongoDB and Mongoose.`
-- `Add category and tag CRUD endpoints with clean validation and simple error handling.`
-- `Add task filtering by category, tags, and status with easy-to-read controller and service code.`
-- `Add a BullMQ reminder scheduler that reschedules on due date update and cancels on task completion.`
-- `Add a completion webhook queue with 3 retries and exponential backoff using BullMQ and axios.`
-- `Write a human-readable README for a college assignment with setup, endpoints, design choices, and demo steps.`
-
-## Notes
-
-- This project is designed to be simple, explainable, and practical for assignment submission.
-- If you want, you can also add Postman collection export and sample screenshots before submission.
