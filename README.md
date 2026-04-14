@@ -1,5 +1,8 @@
 # Task Management API - Assignment 3
 
+## Demo Video:
+https://drive.google.com/file/d/19S-sRAx7qKLw70byZeHfVx5l4d8bcSIJ/view?usp=drive_link
+
 This project is a clean backend solution for the final assignment. It uses:
 
 - `PostgreSQL` for user details
@@ -326,8 +329,6 @@ I chose dynamic categories because they are easier to demonstrate and more flexi
 ### Why tags are managed separately
 
 Tags are free-form text in the assignment, but separate tag endpoints were also requested. Keeping them in a dedicated collection makes create, update, delete, and filtering simpler.
-
-## Demo Video:
 
 
 ## GitHub Flow
